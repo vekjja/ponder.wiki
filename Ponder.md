@@ -1,4 +1,4 @@
-## An OpenAI Powered Chat Bot.   
+An OpenAI Powered Chat Bot.   
 
 
 
