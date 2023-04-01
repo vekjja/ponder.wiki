@@ -1,1 +1,6 @@
-Welcome to the ponder wiki!
+# Ponder
+
+#### An OpenAI Powered Chat Bot.   
+
+
+
