@@ -1,11 +1,7 @@
-# Ponder Quick Setup
-###### Setp-By-Step Guide to Setting up Ponder CLI
-
-Ponder uses the OpenAI API for AI chat completion.  
-API keys are required to communicate with the API.  
+# Quick Setup
 
 # Prerequisites
-* Some familiaarity with your system's CLI terminal 
+* Some familiarity with your system's CLI terminal 
 * [Golang](https://go.dev/doc/install) installed and available on your system
 
 
@@ -19,10 +15,10 @@ API keys are required to communicate with the API.
   * `go install github.com/seemywingz/ponder`
 
 ### 3. Set Environment Variables
-  * In a CLI terminal export your API Key
+  * In a CLI terminal, export your API Key
     * `export OPENAI_API_KEY="REPLACE WITH YOUR API KEY"`
-    * Make sure to use your acrual API key
+    * Make sure to use your actual API key
 
 ### 4. Ponder Something Interesting
-  * In the same terminal instance give a prompt to ponder
+  * In the same terminal instance, give a prompt to ponder
     * `ponder chat -p "something interesting"`
