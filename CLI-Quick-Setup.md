@@ -1,5 +1,3 @@
-# Quick Setup
-
 # Prerequisites
 * Some familiarity with your system's CLI terminal 
 * [Golang](https://go.dev/doc/install) installed and available on your system
